@@ -8,7 +8,7 @@ memetakannya ke nada terdekat dari enam senar standar, lalu menampilkan
 nama nada, frekuensi terukur, dan deviasi dalam sen di OLED — lengkap
 dengan petunjuk KENCANGKAN / KENDORKAN sampai layar menulis PAS.
 
-> 🎥 **Video demo (YouTube Shorts):** link menyusul setelah upload
+> 🎥 **Video demo (YouTube Shorts):** https://www.youtube.com/shorts/B_25yIVbJKA
 
 ## Angka yang dipakai alat ini
 
